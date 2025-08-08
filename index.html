@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICICI Bank – Payment & Account Help | Call Support</title>
+  <meta name="description" content="Get quick help for ICICI Bank payment-related issues: credit card, bank account, net banking, UPI, transaction failures, refunds, and more. Speak to a support executive now." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand: #ff6600; /* warm accent */
+      --brand-dark: #e25700;
+      --bg: #f4f7fb;
+      --text: #1f2a37;
+      --muted: #6b7280;
+      --card: #ffffff;
+      --ok: #16a34a;
+      --warning: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); }
+    header {
+      background: linear-gradient(120deg, var(--brand) 0%, #ff8f3d 100%);
+      color: #fff; padding: 28px 16px 18px; text-align: center; position: relative; overflow: hidden;
+    }
+    header .badge { display: inline-block; background: rgba(255,255,255,0.2); padding: 6px 12px; border-radius: 999px; font-size: 12px; margin-bottom: 10px; }
+    header h1 { margin: 6px auto 8px; font-size: clamp(22px, 4vw, 34px); line-height: 1.2; max-width: 820px; }
+    header p { margin: 0 auto; max-width: 820px; color: #fff; opacity: 0.95; }
+    .container { max-width: 1080px; margin: 22px auto; padding: 0 16px; }
+    .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px; align-items: center; }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } }
+    .card { background: var(--card); border-radius: 18px; box-shadow: 0 10px 30px rgba(2, 6, 23, 0.07); padding: 20px; }
+    .cta { display: inline-flex; align-items: center; gap: 10px; background: var(--brand); color: #fff; border: 0; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; transition: transform .06s ease, background .2s ease; }
+    .cta:hover { background: var(--brand-dark); transform: translateY(-1px); }
+    .cta small { opacity: .95; font-weight: 600; }
+    .trust { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; color: var(--muted); font-size: 13px; }
+    .trust .dot { width: 6px; height: 6px; border-radius: 50%; background: #d1d5db; align-self: center; }
+
+    .issues { margin-top: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    @media (max-width: 900px) { .issues { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .issues { grid-template-columns: 1fr; } }
+    .issue { padding: 16px; border: 1px solid #eef2f7; border-radius: 14px; background: #fff; }
+    .issue h3 { margin: 0 0 6px; font-size: 16px; }
+    .issue p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    .steps { margin-top: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    @media (max-width: 900px) { .steps { grid-template-columns: 1fr; } }
+    .step { background: #fff; border-radius: 14px; padding: 16px; border: 1px solid #eef2f7; }
+    .step h4 { margin: 0 0 6px; }
+    .step p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    .faq { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 900px) { .faq { grid-template-columns: 1fr; } }
+    details { background: #fff; border-radius: 14px; padding: 14px 16px; border: 1px solid #eef2f7; }
+    details summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--muted); }
+
+    .disclaimer { margin: 22px 0 84px; color: var(--muted); font-size: 13px; }
+
+    .sticky-call { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid #e5e7eb; padding: 10px 16px; display: flex; justify-content: center; z-index: 999; }
+    .sticky-call a { width: 100%; max-width: 1080px; text-align: center; }
+
+    .icon { width: 40px; height: 40px; border-radius: 10px; background: #fff; display: grid; place-items: center; box-shadow: 0 4px 10px rgba(2,6,23,0.08); }
+    .icon svg { width: 22px; height: 22px; }
+
+    /* Accessibility */
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What issues can I get help with?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Support for ICICI Bank payment-related queries including credit card, bank account, net banking, UPI, refunds, and transaction disputes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this the official ICICI Bank website?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. This is an independent support helpline for informational assistance related to ICICI Bank services. We are not affiliated with ICICI Bank."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <span class="badge">Independent Helpline • Call Support</span>
+    <h1>ICICI Bank – Payment, Credit Card & Account Help</h1>
+    <p>Facing issues with credit cards, bank accounts, net banking, UPI, or payments? Speak directly to a support executive for quick guidance.</p>
+  </header>
+
+  <div class="container">
+    <section class="hero">
+      <div class="card">
+        <h2 style="margin:0 0 8px">Get Help in Minutes</h2>
+        <p style="margin:0 0 16px; color: var(--muted)">Trusted assistance for ICICI Bank payment-related problems: from failed transactions to card charges and account access.</p>
+        <a class="cta" href="tel:+919693949804" aria-label="Call now +91 96939 49804">
+          <span class="icon" aria-hidden="true">
+            <!-- Phone Icon -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 5c0-1.1.9-2 2-2h2.2c.9 0 1.6.6 1.8 1.5l.6 3A2 2 0 0 1 7 10l1.7 1.7a16 16 0 0 0 3.6 2.6l.7.4a2 2 0 0 0 2.4-.4l1.6-1.6a2 2 0 0 1 2.5-.3l2.8 1.6c.8.5 1.1 1.5.7 2.3L21 20a3 3 0 0 1-2.7 1.6C9.9 21.6 2 13.7 2 4.9V5Z" stroke="currentColor" stroke-width="1.5"/></svg>
+          </span>
+          <div>
+            <div>Call Now</div>
+            <small>+91 96939 49804</small>
+          </div>
+        </a>
+        <div class="trust">
+          <span>Instant connection</span><span class="dot"></span>
+          <span>No forms • No WhatsApp</span><span class="dot"></span>
+          <span>Available 9am–9pm IST</span>
+        </div>
+      </div>
+
+      <div class="card" aria-hidden="true">
+        <!-- Clean illustration (no logos) -->
+        <svg viewBox="0 0 460 300" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Support illustration">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff8f2"/>
+              <stop offset="1" stop-color="#ffe6d5"/>
+            </linearGradient>
+          </defs>
+          <rect width="100%" height="100%" rx="16" fill="url(#g1)"/>
+          <g transform="translate(60,40)">
+            <rect x="0" y="0" width="220" height="140" rx="14" fill="#ffffff" stroke="#eee"/>
+            <rect x="16" y="20" width="80" height="12" rx="6" fill="#ff8f3d"/>
+            <rect x="16" y="44" width="168" height="10" rx="5" fill="#ffd4b5"/>
+            <rect x="16" y="66" width="140" height="10" rx="5" fill="#ffd4b5"/>
+            <rect x="16" y="88" width="112" height="10" rx="5" fill="#ffd4b5"/>
+          </g>
+          <g transform="translate(300,70)">
+            <circle cx="50" cy="50" r="50" fill="#fff" stroke="#eee"/>
+            <path d="M35 50a15 15 0 0 1 30 0v16h-30V50Z" fill="#ff8f3d"/>
+            <circle cx="50" cy="38" r="10" fill="#ffd4b5"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="issues" aria-labelledby="issues-title">
+      <h2 id="issues-title" class="sr-only">Common Issues We Handle</h2>
+      <div class="issue">
+        <h3>Credit Card Problems</h3>
+        <p>Payments declined, extra charges, EMI conversion, limit & statement queries.</p>
+      </div>
+      <div class="issue">
+        <h3>Bank Account & Net Banking</h3>
+        <p>Login issues, account lock, KYC updates, balance & statement assistance.</p>
+      </div>
+      <div class="issue">
+        <h3>UPI / IMPS / NEFT</h3>
+        <p>Failed transfers, pending refunds, beneficiary issues, wrong credits/debits.</p>
+      </div>
+      <div class="issue">
+        <h3>Transaction Disputes</h3>
+        <p>Card not present charges, double debit, ATM cash not received, chargebacks.</p>
+      </div>
+      <div class="issue">
+        <h3>Loan & EMI Payments</h3>
+        <p>Auto-debit failures, bounce charges, pre-closure & NOC related guidance.</p>
+      </div>
+      <div class="issue">
+        <h3>Refunds & Reversals</h3>
+        <p>Merchant refunds pending, reversal timelines, reference number tracking.</p>
+      </div>
+    </section>
+
+    <section class="steps" aria-labelledby="steps-title">
+      <h2 id="steps-title" class="sr-only">How It Works</h2>
+      <div class="step">
+        <h4>1) Call the Helpline</h4>
+        <p>Tap the Call button below to connect instantly with a support executive.</p>
+      </div>
+      <div class="step">
+        <h4>2) Share Your Issue</h4>
+        <p>Describe the problem (card, account, payment, UPI). We guide you step by step.</p>
+      </div>
+      <div class="step">
+        <h4>3) Get Resolution Steps</h4>
+        <p>Follow safe, verified steps to track, dispute, or fix the issue quickly.</p>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="sr-only">Frequently Asked Questions</h2>
+      <details>
+        <summary>Is this the official ICICI Bank website?</summary>
+        <p>No. This is an independent helpline for informational assistance with ICICI Bank-related issues. We are not affiliated with or endorsed by ICICI Bank.</p>
+      </details>
+      <details>
+        <summary>What information do I need when I call?</summary>
+        <p>Keep your last transaction reference (if any), registered mobile number, and a brief description of the issue. Never share full card numbers, CVV, or OTP with anyone.</p>
+      </details>
+      <details>
+        <summary>Can you fix failed transactions and refund delays?</summary>
+        <p>We guide you with bank-approved steps to trace reference numbers, raise disputes, and understand refund timelines.</p>
+      </details>
+      <details>
+        <summary>Do you have a form or WhatsApp?</summary>
+        <p>No forms and no WhatsApp here. For your security and faster help, we use a direct phone helpline only.</p>
+      </details>
+    </section>
+
+    <p class="disclaimer">Disclaimer: This site provides independent support for ICICI Bank payment, credit card, and account-related queries. We are not the official bank website, nor affiliated with ICICI Bank. Information here is for guidance only.</p>
+  </div>
+
+  <div class="sticky-call" role="region" aria-label="Call to action bar">
+    <a class="cta" href="tel:+919693949804">
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 5c0-1.1.9-2 2-2h2.2c.9 0 1.6.6 1.8 1.5l.6 3A2 2 0 0 1 7 10l1.7 1.7a16 16 0 0 0 3.6 2.6l.7.4a2 2 0 0 0 2.4-.4l1.6-1.6a2 2 0 0 1 2.5-.3l2.8 1.6c.8.5 1.1 1.5.7 2.3L21 20a3 3 0 0 1-2.7 1.6C9.9 21.6 2 13.7 2 4.9V5Z" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      <div>
+        <div>Call Now for ICICI Help</div>
+        <small>+91 96939 49804 • No Forms • No WhatsApp</small>
+      </div>
+    </a>
+  </div>
+</body>
+</html>
